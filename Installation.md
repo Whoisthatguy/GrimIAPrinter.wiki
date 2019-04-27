@@ -13,7 +13,8 @@ Either use the comandline interface or set your desired settings as start parame
 ***
 **After Installation:**
 
-I highly recommend to either put your settings into the config (prefered) or write a batch file with startup parameters.  
+I highly recommend to either put your settings into the config (prefered) or write a batch file with startup parameters. 
+A description of all settings/starupparameters can be found [here](https://github.com/Whoisthatguy/GrimIAPrinter/wiki/Installation).  
 The GrimIAPrinter.exe.config will be in the installation directory.  
 Default path should be: C:\Program Files (x86)\GrimIAPrinter  
 Both options will save you lots of time by not typing your desired configuration everytime.  
