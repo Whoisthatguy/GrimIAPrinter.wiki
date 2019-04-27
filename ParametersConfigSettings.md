@@ -14,7 +14,7 @@ The example path should work if you exchange YOURWINUSER with your windows usern
 If it doesn't you can find the userdata.db if you open GD ItemAssistant -> go to settings -> click view backups -> go back one folder (IAGD) -> go into the data folder
 startparameter example:  
 -db:"C:\Users\YOURWINUSER\AppData\Local\EvilSoft\IAGD\data\userdata.db" 
-
+***
 -**ItemLevel**(-ilvl:"value"):  
 -In GrimIAPrinter.exe.config under appsettings -> ItemLevel  
 This sets the minimum itemlevel that will be printed, all items below will be ignored. (default = 84)  
@@ -28,7 +28,7 @@ This sets the minimum rarity that will be printed, all rarities below will be ig
 Rarity order (and valid rarity inputs) is in this case white < blue < green < purple (Reason for this is because I value MIs higher than blues, deal with it.)
 startparameter example:  
 -r:"green"
-
+***
 -**GreenExclusion**(-ex:"value, value, value,...")  
 -In GrimIAPrinter.exe.config under appsettings -> GreenExclusion  
 This excludes certain Greens. This can be used to exlude green items that are only collected for crafting purposes,
@@ -39,16 +39,17 @@ for example by just writing "Sword, Axe" which will exclude all green items with
 GreenExclusion in GrimIAPrinter.exe.config will be combined/unified with GreenExclusion from parameters or commandLineInput  
 startparameter example:  
 -ex:"Spectral Longsword, Troll Bonecrusher" 
-
+***
 -**OutputPath**(-out:"pathWithoutFileName")  
 -In GrimIAPrinter.exe.config under appsettings -> OutputPath  
 This is the folderpath were the outputfile will be saved. (default = Desktop\GrimIAPrinterOutput\)  
 startparameter example:  
 -out:"C:\Users\Test\Documents\GrimIAPrinterOutput" 
-
+***
 -**OutputFormat**(-f:"value")  
 -In GrimIAPrinter.exe.config under appsettings -> OutputFormat  
 This defines what output should be generated.  
 Valid formats are: plaintext, googlesheets, forum, html  
 startparameter example:  
 -f:"googlesheets"
+***
