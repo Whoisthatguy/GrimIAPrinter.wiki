@@ -21,7 +21,7 @@ This sets the minimum itemlevel that will be printed, all items below will be ig
 Only integer values (whole numbers) are accepted  
 startparameter example:  
 -ilvl:"84" 
-
+***
 -**Rarity**(-r:"value"):  
 -In GrimIAPrinter.exe.config under appsettings -> Rarity  
 This sets the minimum rarity that will be printed, all rarities below will be ignored. (default = purple)  
