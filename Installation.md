@@ -6,13 +6,13 @@ This means the app will **NOT** print items that are in your normal Grim Dawn st
 **Installation:**
 
 
-
+***
 **Usage:**
 
 Either use the comandline interface or set your desired settings as start parameters or write your settings into GrimIAPrinter.exe.config (recommended because its faster and your settings will probably stay the same).
 The commandline interface will only show up if you start the app with 0 startparameters and if it is enabled in the config (enabled by default). 
 The GrimIAPrinter.exe.config will be in the installation directory. Default should be: C:\Program Files (x86)\GrimIAPrinter
-
+***
 **After Installation:**
 
 I highly recommend to either put your settings into the config (prefered) or write a batch file with startup parameters.
@@ -20,6 +20,7 @@ Both options will save you lots of time by not typing your desired configuration
 The commandline interface is nice for testing stuff or for trying a specific new configuration.
 
 Setting up GrimIAPrinter.exe.config:
+
 To do that **fill out at least the GD ItemAssistant Database Path** in the config.
 Also in GrimIAPrinter.exe.config -> CmdLineInputsEnabled write "false" instead of "true".
 Lasty edit the desired filter options in GrimIAPrinter.exe.config -> appsettings
