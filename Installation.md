@@ -5,7 +5,7 @@ This means the app will **NOT** print items that are in your normal Grim Dawn st
 
 **Installation:**
 
-
+Get the latest release from [here](https://github.com/Whoisthatguy/GrimIAPrinter/releases) and install it on your computer.
 
 ***
 **Usage:**
