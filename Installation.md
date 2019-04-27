@@ -11,8 +11,7 @@ Get the latest release from [here](https://github.com/Whoisthatguy/GrimIAPrinter
 **Usage:**
 
 Either use the comandline interface or set your desired settings as start parameters or write your settings into GrimIAPrinter.exe.config (recommended because its faster and your settings will probably stay the same). The commandline interface will only show up if you start the app with 0 startparameters and if it is enabled in the config (enabled by default).  
-The app will require admin rights to run, because it will try to modify it's own config and write a logfile in its folder.  
-This is not possible under normal user rights if the app was installed into C:\Program Files (x86) for example. 
+The app will require admin rights to run, because it will try to modify it's own config and write a logfile in its folder. This is not possible under normal user rights if the app was installed into C:\Program Files (x86) for example. 
 ***
 **After Installation:**
 
